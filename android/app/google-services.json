@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689172060711",
+    "project_id": "fir-query-a797d",
+    "storage_bucket": "fir-query-a797d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689172060711:android:105fe3e722575077528c02",
+        "android_client_info": {
+          "package_name": "com.example.firebase_query"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn9V_pnoTuoDAC49W25CYrKXiSF50UqLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
